@@ -1,1 +1,1 @@
-Welcome to the [Electronics Showcase](http://amzn.to/1UHmSA5) wiki! 
+Welcome to the [Electronics Showcase](http://amzn.to/1UHmSA5) ![](https://images-na.ssl-images-amazon.com/images/G/01/img16/consumer-electronics/egg/content-grid/egg_fathersday_GiftFinder_1340_777_big.jpg)
